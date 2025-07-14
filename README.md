@@ -14,7 +14,7 @@ En esta fase se lleva a cabo la recopilación de información desde fuentes exte
 
 - API de Spotify: Se extrae información relevante sobre artistas, canciones, géneros musicales, tipo (canción o álbum), nombre de la canción, año de lanzamiento, etc.
 
-- API de Last FM: Se obtiene información complementaria como biografías de artistas, popularidad y estadisticas de reproducción, artistas similares, etc.
+- API de Last.fm: Se obtiene información complementaria como biografías de artistas, popularidad y estadisticas de reproducción, artistas similares, etc.
 
 - Almacenamiento: Los datos recopilados son procesados y almacenados en archivos CSV estructurados, que servirán como fuente para la posterior carga en la base de datos.
 
@@ -88,20 +88,27 @@ La última fase consiste en una presentación visual de los resultados obtenidos
 3. Sigue las instrucciones en el archivo para la extracción de datos y creación de los archivos CSV
 4. Ejecuta el archivo secundario: `Prueba_estructura.ipynb` 
 5. Sigue las instrucciones en el archivo para la creacióon de la BBDD
-6. Abre MySQL Workbench para realizar las consultas
+6. Abre MySQL Workbench para realizar las consultasgit style
 
 ---
 
 ## Estructura del repositorio
 
-da-project-promo-54-modulo-2-team-2
-├── .gitignore
+da-project-promo-54-modulo-2-team-2/
+│
 ├── README.md
+│
+├── .gitignore
+│
 ├── artists.csv
+│
 ├── artists_data.csv
+│
 ├── extraccion_spotify_english.ipynb
+│
 ├── similar_artist_data.csv
-├── songs.csv
+│
+└── songs.csv
 
 ---
 

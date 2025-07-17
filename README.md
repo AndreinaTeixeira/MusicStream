@@ -39,9 +39,11 @@ El objetivo de esta fase fue extraer conocimiento útil a partir de los datos al
 ### Ejemplos de consultas:
 
 ¿Cuál es el artista más popular y a qué género pertenece?
+
 ![Texto alternativo](resources/query2.PNG)
 
 ¿Cuántas canciones y artistas tenemos en nuestra BBDD? 
+
 ![Texto alternativo](resources/query1.PNG)
 
 ---

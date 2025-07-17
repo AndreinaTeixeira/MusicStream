@@ -39,10 +39,10 @@ El objetivo de esta fase fue extraer conocimiento útil a partir de los datos al
 ### Ejemplos de consultas:
 
 ¿Cuál es el artista más popular y a qué género pertenece?
-![Texto alternativo](resources/query2.png)
+![Texto alternativo](resources/query2.PNG)
 
 ¿Cuántas canciones y artistas tenemos en nuestra BBDD? 
-![Texto alternativo](resources/query1.png)
+![Texto alternativo](resources/query1.PNG)
 
 ---
 
@@ -98,13 +98,13 @@ da-project-promo-54-modulo-2-team-2/
 
 [Andreina Teixeira](https://github.com/AndreinaTeixeira)
 
-[Marta Morell ](https://github.com/martamorell)
+[Marta Morell](https://github.com/martamorell)
 
 [Mar Pastor](https://github.com/MarPastor)
 
 [Julia Becaria Coquet](https://github.com/juliabeco)
 
-[Estefanía Moreno Delmo](https://github.com/fany_data)
+[Estefanía Moreno Delmo](https://github.com/fany-data)
 
 ---
 
